@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Table | Basavakalyan Empire</title>
+<meta name="description" content="Signature dishes and the wider menu at Basavakalyan Empire — mutton-first Kalyani cooking on Road No. 5, Banjara Hills.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500;1,9..144,600&family=Newsreader:ital,wght@0,350;0,500;0,600;1,350;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .menu-list{ margin-top:20px; }
+  .menu-row{ display:flex; justify-content:space-between; align-items:baseline; gap:24px; padding:18px 0; border-top:1px solid var(--line); }
+  .menu-list .menu-row:last-child{ border-bottom:1px solid var(--line); }
+  .menu-row .mi{ }
+  .menu-row .mi h4{ font-family:'Fraunces', serif; font-weight:500; font-size:1.15rem; color:var(--ink); }
+  .menu-row .mi p{ color:var(--ink-soft); font-size:0.9rem; margin-top:5px; max-width:480px; line-height:1.6; }
+  .menu-row .price{ font-family:'Fraunces', serif; font-style:italic; color:var(--gold); white-space:nowrap; font-size:0.95rem; }
+  .menu-category{ margin-top:70px; }
+  .menu-category:first-child{ margin-top:0; }
+  .menu-category h3{ font-size:1.5rem; display:flex; align-items:center; gap:16px; }
+  .menu-category h3::after{ content:''; flex:1; height:1px; background:var(--line); }
+  .menu-disclaimer{ margin-top:60px; padding:28px 30px; border:1px solid var(--line); background:var(--paper); font-style:italic; color:var(--ink-soft); font-size:0.92rem; line-height:1.7; }
+</style>
+</head>
+<body>
+
+  <div id="loader">
+    <div class="crest">
+      <svg viewBox="0 0 80 80"><circle class="crest-ring" cx="40" cy="40" r="34"/><text class="crest-letters" x="40" y="48" text-anchor="middle">BE</text></svg>
+      <div class="crest-label">Basavakalyan Empire</div>
+    </div>
+  </div>
+
+  <header id="siteHeader">
+    <a href="index.html" class="logo"><small>Basavakalyan</small><strong>Empire</strong></a>
+    <nav>
+      <ul id="navList">
+        <li><a href="index.html" data-page="index.html">Home</a></li>
+        <li><a href="our-story.html" data-page="our-story.html">Our Story</a></li>
+        <li><a href="the-table.html" data-page="the-table.html">The Table</a></li>
+        <li><a href="guest-book.html" data-page="guest-book.html">Guest Book</a></li>
+        <li><a href="visit.html" data-page="visit.html">Visit</a></li>
+      </ul>
+    </nav>
+    <a href="visit.html#reserve" class="nav-cta">Reserve</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
+  </header>
+
+  <section class="banner">
+    <div class="banner-photo" style="background-image:url('assets/img/dish-mixed-grill-1.jpg'); background-position:center 35%;"></div>
+    <div class="wrap banner-inner">
+      <div class="eyebrow">The Table</div>
+      <h1>Mutton-first,<br>by design.</h1>
+      <p>Very few chicken or vegetarian options — this is a menu built around Kalyani tradition, cooked the way it always was on the highway.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">The Signatures</div>
+        <div class="rule"></div>
+        <h2>Where every new guest should start.</h2>
+      </div>
+      <div class="dish-list reveal" style="margin-top:20px;">
+        <div class="dish">
+          <div class="dish-photo"><img src="assets/img/biryani-platter.jpg" alt="Basavakalyan Empire signature mutton biryani platter"></div>
+          <div><div class="dish-num">01</div><h3>Mutton Biryani</h3><p>A pakki-akhni style biryani, built on the family's own Kalyani recipe — layered, dum-sealed, and finished exactly as it was on the highway.</p></div>
+        </div>
+        <div class="dish">
+          <div class="dish-photo"><img src="assets/img/dish-goat-chops.jpg" alt="Laham Charsi, crispy roasted mutton, char-finished"></div>
+          <div><div class="dish-num">02</div><h3>Laham Charsi</h3><p>Crispy roasted mutton, char-finished over open fire — the dish regulars order before they've even sat down.</p></div>
+        </div>
+        <div class="dish">
+          <div class="dish-photo"><img src="assets/img/dish-seekh-kebab.jpg" alt="Mutton seekh kebab served with dip"></div>
+          <div><div class="dish-num">03</div><h3>Mutton Kebabs &amp; Chops</h3><p>Fire-cooked skewers and bone-in chops, marinated and kept simple on purpose — spice and smoke, nothing else in the way.</p></div>
+        </div>
+      </div>
+      <div class="gallery-strip reveal">
+        <div class="g-item"><img src="assets/img/dish-mutton-wings.jpg" alt="Grilled mutton wings"></div>
+        <div class="g-item"><img src="assets/img/dish-bone-chops.jpg" alt="Marinated bone-in mutton chops"></div>
+        <div class="g-item"><img src="assets/img/dish-mixed-grill-2.jpg" alt="Mixed grill board"></div>
+        <div class="g-item"><img src="assets/img/interior-dining.jpg" alt="Dining room at Basavakalyan Empire"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap" style="max-width:820px;">
+      <div class="section-head reveal">
+        <div class="eyebrow">The Wider Table</div>
+        <div class="rule"></div>
+        <h2>The rest of what's cooking.</h2>
+        <p class="lede">A representative spread of what the kitchen is built around — the full, current à la carte is confirmed table-side, since a working kitchen's offerings shift with the season and the market.</p>
+      </div>
+
+      <div class="menu-list reveal">
+        <div class="menu-category">
+          <div class="menu-category-head"><img src="assets/img/dish-mutton-wings.jpg" alt="Grilled mutton from the fire"><h3>From the Fire</h3></div>
+          <div class="menu-row"><div class="mi"><h4>Mutton Seekh Kebab</h4><p>Hand-minced and skewered, grilled over open charcoal.</p></div><div class="price">On request</div></div>
+          <div class="menu-row"><div class="mi"><h4>Mutton Chops</h4><p>Bone-in, marinated overnight, finished on the grill.</p></div><div class="price">On request</div></div>
+          <div class="menu-row"><div class="mi"><h4>Laham Charsi</h4><p>Crispy roasted mutton, the Empire's signature.</p></div><div class="price">On request</div></div>
+          <div class="menu-row"><div class="mi"><h4>Mutton Tikka</h4><p>Marinated cubes, char-grilled and rested before serving.</p></div><div class="price">On request</div></div>
+        </div>
+
+        <div class="menu-category">
+          <div class="menu-category-head"><img src="assets/img/biryani-platter.jpg" alt="Biryani and rice at Basavakalyan Empire"><h3>Biryani &amp; Rice</h3></div>
+          <div class="menu-row"><div class="mi"><h4>Mutton Biryani (Pakki Akhni)</h4><p>The Empire's dum-sealed signature.</p></div><div class="price">On request</div></div>
+          <div class="menu-row"><div class="mi"><h4>Nalli Biryani</h4><p>Built around slow-cooked shank, for the table that wants both textures.</p></div><div class="price">On request</div></div>
+          <div class="menu-row"><div class="mi"><h4>Keema Rice</h4><p>Minced mutton folded through fragrant rice.</p></div><div class="price">On request</div></div>
+        </div>
+
+        <div class="menu-category">
+          <div class="menu-category-head"><img src="assets/img/dish-bone-chops.jpg" alt="Slow-cooked mutton from the handi"><h3>From the Handi</h3></div>
+          <div class="menu-row"><div class="mi"><h4>Nalli Mutton</h4><p>Slow-cooked shank, tender to the bone — a table favourite for sharing.</p></div><div class="price">On request</div></div>
+          <div class="menu-row"><div class="mi"><h4>Mutton Curry, Kalyani Style</h4><p>The family's own recipe, unchanged since the highway.</p></div><div class="price">On request</div></div>
+          <div class="menu-row"><div class="mi"><h4>Haleem</h4><p>Seasonal — ask what's running today.</p></div><div class="price">Seasonal</div></div>
+        </div>
+
+        <div class="menu-category">
+          <div class="menu-category-head"><img src="assets/img/dish-mixed-grill-2.jpg" alt="For the adventurous eater"><h3>For the Adventurous</h3></div>
+          <div class="menu-row"><div class="mi"><h4>Roasted Goat Head</h4><p>Not on every menu in the city — a Kalyani specialty served for those who know to ask.</p></div><div class="price">On request</div></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Breads &amp; Sides</h3>
+          <div class="menu-row"><div class="mi"><h4>Tandoori Roti / Naan</h4><p>Baked to order, fresh off the tandoor.</p></div><div class="price">On request</div></div>
+          <div class="menu-row"><div class="mi"><h4>Onion Salan &amp; Raita</h4><p>The standard table accompaniment to any biryani here.</p></div><div class="price">On request</div></div>
+        </div>
+      </div>
+
+      <div class="menu-disclaimer reveal">
+        Menu shown here is representative of the kitchen's mutton-first identity and known signatures. Exact dish availability, seasonal items and pricing are confirmed in-house or by phone ahead of your visit — a working fire kitchen's board changes with the day.
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <div class="eyebrow">Hungry Yet</div>
+      <h2>The table is set. Come find it.</h2>
+      <p>Road No. 5, Banjara Hills — walk in, or reserve ahead for groups and families.</p>
+      <a href="visit.html" class="btn-solid">Visit The Empire</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col footer-blurb">
+          <h5>Basavakalyan Empire</h5>
+          <p>A mutton-first house of Kalyani tradition — from a Karnataka highway to Road No. 5, Banjara Hills, Hyderabad.</p>
+          <div class="footer-newsletter">
+            <form id="newsForm">
+              <input type="email" placeholder="Join our table — email" required>
+              <button type="submit">Join</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="our-story.html">Our Story</a>
+          <a href="the-table.html">The Table</a>
+          <a href="guest-book.html">Guest Book</a>
+          <a href="visit.html">Visit</a>
+        </div>
+        <div class="footer-col">
+          <h5>Visit</h5>
+          <p>Road No. 5, Banjara Hills<br>Hyderabad, Telangana 500034</p>
+          <a href="visit.html#reserve">Reservations &rarr;</a>
+          <a id="toTop" href="#top">Back to top &uarr;</a>
+        </div>
+        <div class="footer-col">
+          <h5>Follow</h5>
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="#" target="_blank" rel="noopener">Zomato</a>
+          <a href="#" target="_blank" rel="noopener">Google Reviews</a>
+        </div>
+      </div>
+      <div class="footer-wordmark-wrap"><div class="footer-wordmark">Basavakalyan Empire</div></div>
+      <div class="footer-bottom">
+        <div>&copy; <span class="footer-year"></span> Basavakalyan Empire, Banjara Hills</div>
+        <div class="footer-legal"><a href="#">Privacy</a><a href="#">Press</a></div>
+      </div>
+      <div class="dev-credit">Developed by <a href="https://www.faizcodex.com" target="_blank" rel="noopener">FaizCodex</a></div>
+    </div>
+  </footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

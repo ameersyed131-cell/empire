@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visit | Basavakalyan Empire</title>
+<meta name="description" content="Visit Basavakalyan Empire on Road No. 5, Banjara Hills, Hyderabad — address, map, and how to plan your table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500;1,9..144,600&family=Newsreader:ital,wght@0,350;0,500;0,600;1,350;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .faq{ border-top:1px solid var(--line); padding:26px 0; }
+  .faq:last-child{ border-bottom:1px solid var(--line); }
+  .faq h4{ font-family:'Fraunces', serif; font-weight:500; font-size:1.15rem; margin-bottom:10px; }
+  .faq p{ color:var(--ink-soft); font-size:0.96rem; line-height:1.75; max-width:640px; }
+</style>
+</head>
+<body>
+
+  <div id="loader">
+    <div class="crest">
+      <svg viewBox="0 0 80 80"><circle class="crest-ring" cx="40" cy="40" r="34"/><text class="crest-letters" x="40" y="48" text-anchor="middle">BE</text></svg>
+      <div class="crest-label">Basavakalyan Empire</div>
+    </div>
+  </div>
+
+  <header id="siteHeader">
+    <a href="index.html" class="logo"><small>Basavakalyan</small><strong>Empire</strong></a>
+    <nav>
+      <ul id="navList">
+        <li><a href="index.html" data-page="index.html">Home</a></li>
+        <li><a href="our-story.html" data-page="our-story.html">Our Story</a></li>
+        <li><a href="the-table.html" data-page="the-table.html">The Table</a></li>
+        <li><a href="guest-book.html" data-page="guest-book.html">Guest Book</a></li>
+        <li><a href="visit.html" data-page="visit.html">Visit</a></li>
+      </ul>
+    </nav>
+    <a href="visit.html#reserve" class="nav-cta">Reserve</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
+  </header>
+
+  <section class="banner">
+    <div class="banner-photo" style="background-image:url('assets/img/interior-lounge.jpg'); background-position:center 25%;"></div>
+    <div class="wrap banner-inner">
+      <div class="eyebrow">Visit</div>
+      <h1>Come hungry.<br>Come early.</h1>
+      <p>Road No. 5, Banjara Hills — three floors, one fire, and a table that's usually worth the short wait.</p>
+    </div>
+  </section>
+
+  <section id="reserve">
+    <div class="wrap">
+      <div class="find-grid">
+        <div class="reveal">
+          <div class="eyebrow">Find Us</div>
+          <div class="rule"></div>
+          <div class="find-list">
+            <div class="find-item"><h4>Address</h4><p>8-2-335, 4, Road No. 5, SBI Executive Enclave, Green Valley, Banjara Hills, Hyderabad, Telangana 500034</p></div>
+            <div class="find-item"><h4>Reservations</h4><p class="ph">[Add restaurant phone number]</p></div>
+            <div class="find-item"><h4>Email</h4><p class="ph">[Add restaurant email]</p></div>
+            <div class="find-item"><h4>Timings</h4><p class="ph">[Confirm hours &mdash; kitchen is known to ease up between 2&ndash;7pm before the dinner rush]</p></div>
+            <div class="find-item"><h4>Floors</h4><p>Ground &mdash; open to all &middot; First &mdash; groups &middot; Second &mdash; families</p></div>
+          </div>
+          <div class="hero-actions" style="margin-top:34px; display:flex; gap:16px; flex-wrap:wrap;">
+            <a href="https://www.google.com/maps/search/?api=1&query=Basavakalyan+Empire+Banjara+Hills+Hyderabad" class="btn-solid" target="_blank" rel="noopener">Get Directions</a>
+            <a href="tel:" class="btn-line">Call Ahead</a>
+          </div>
+        </div>
+        <div class="map-box reveal">
+          <iframe title="Basavakalyan Empire location map" src="https://www.google.com/maps?q=8-2-335+Road+No+5+SBI+Executive+Enclave+Green+Valley+Banjara+Hills+Hyderabad+Telangana+500034&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Reserve a Table</div>
+        <div class="rule"></div>
+        <h2>Tell us when you're coming.</h2>
+        <p class="lede">Fill in a few details below and we'll open WhatsApp with your request already written out — just hit send and we'll confirm your table there.</p>
+      </div>
+
+      <div class="reserve-panel reveal" style="margin-top:44px;">
+        <form class="reserve-form" id="reserveForm">
+          <div class="field">
+            <label for="rName">Full Name</label>
+            <input type="text" id="rName" name="rName" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="rPhone">Phone Number</label>
+            <input type="tel" id="rPhone" name="rPhone" placeholder="+91 90000 00000" required>
+          </div>
+          <div class="field">
+            <label for="rGuests">Guests</label>
+            <select id="rGuests" name="rGuests">
+              <option>1</option><option>2</option><option selected>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8+</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="rFloor">Preferred Floor</label>
+            <select id="rFloor" name="rFloor">
+              <option value="No preference">No preference</option>
+              <option value="Ground — open to all">Ground — open to all</option>
+              <option value="First — groups">First — groups</option>
+              <option value="Second — families">Second — families</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="rDate">Date</label>
+            <input type="date" id="rDate" name="rDate" required>
+          </div>
+          <div class="field">
+            <label for="rTime">Time</label>
+            <input type="time" id="rTime" name="rTime" required>
+          </div>
+          <div class="field full">
+            <label for="rNotes">Notes (optional)</label>
+            <textarea id="rNotes" name="rNotes" placeholder="Anything we should know — occasion, allergies, seating requests"></textarea>
+          </div>
+          <button type="submit" class="reserve-submit">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.2-.1.2-.3.3-.5.1-.2 0-.4 0-.5C10 9 9.4 7.6 9.2 7c-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1 0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.6 1.4 5.1L2 22l5-1.3c1.5.8 3.2 1.3 5 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.2-.4-4.5-1.3l-.3-.2-3 .8.8-2.9-.2-.3C4 15 3.5 13.5 3.5 12c0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.5-8.5 8.5z"/></svg>
+            Send Request on WhatsApp
+          </button>
+          <p class="reserve-note">We usually reply within the hour during service. For same-evening tables, calling ahead is still fastest.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap" style="max-width:780px;">
+      <div class="section-head reveal">
+        <div class="eyebrow">Before You Come</div>
+        <div class="rule"></div>
+        <h2>A few things worth knowing.</h2>
+      </div>
+      <div class="reveal" style="margin-top:10px;">
+        <div class="faq"><h4>Do you take walk-ins?</h4><p>Yes — the ground floor is built for it. For groups or the family floor upstairs, calling ahead is the safer bet, especially on weekends.</p></div>
+        <div class="faq"><h4>Is there anything for non-mutton eaters?</h4><p>The menu is intentionally mutton-first, with very few chicken or vegetarian options. If you're bringing a mixed table, it's worth calling ahead to check what's available that day.</p></div>
+        <div class="faq"><h4>What should a first-time table order?</h4><p>Start with the mutton biryani and the laham charsi — between the two, you'll understand most of what the Empire is about.</p></div>
+        <div class="faq"><h4>Is the roasted goat head always available?</h4><p>It's a specialty rather than a standing menu item — ask when you arrive rather than assuming it's on.</p></div>
+        <div class="faq"><h4>Do you deliver or take online orders?</h4><p>[Confirm current delivery/aggregator partners, if any, and link them here.]</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <div class="eyebrow">One Last Thing</div>
+      <h2>It's worth the trip. It always was.</h2>
+      <p>Road No. 5, Banjara Hills. Bring the appetite you'd have brought to the highway.</p>
+      <a href="the-table.html" class="btn-solid">Preview The Table</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col footer-blurb">
+          <h5>Basavakalyan Empire</h5>
+          <p>A mutton-first house of Kalyani tradition — from a Karnataka highway to Road No. 5, Banjara Hills, Hyderabad.</p>
+          <div class="footer-newsletter">
+            <form id="newsForm">
+              <input type="email" placeholder="Join our table — email" required>
+              <button type="submit">Join</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="our-story.html">Our Story</a>
+          <a href="the-table.html">The Table</a>
+          <a href="guest-book.html">Guest Book</a>
+          <a href="visit.html">Visit</a>
+        </div>
+        <div class="footer-col">
+          <h5>Visit</h5>
+          <p>Road No. 5, Banjara Hills<br>Hyderabad, Telangana 500034</p>
+          <a href="visit.html#reserve">Reservations &rarr;</a>
+          <a id="toTop" href="#top">Back to top &uarr;</a>
+        </div>
+        <div class="footer-col">
+          <h5>Follow</h5>
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="#" target="_blank" rel="noopener">Zomato</a>
+          <a href="#" target="_blank" rel="noopener">Google Reviews</a>
+        </div>
+      </div>
+      <div class="footer-wordmark-wrap"><div class="footer-wordmark">Basavakalyan Empire</div></div>
+      <div class="footer-bottom">
+        <div>&copy; <span class="footer-year"></span> Basavakalyan Empire, Banjara Hills</div>
+        <div class="footer-legal"><a href="#">Privacy</a><a href="#">Press</a></div>
+      </div>
+      <div class="dev-credit">Developed by <a href="https://www.faizcodex.com" target="_blank" rel="noopener">FaizCodex</a></div>
+    </div>
+  </footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
